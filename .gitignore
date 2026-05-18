@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Model checkpoints (download separately — see README)
+*.pt
+*.pth
+*.safetensors
+sam2/
+checkpoints/
+
+# GroundingDINO weights
+*.pth
+groundingdino_swint_ogc.pth
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Exported outputs
+output/
+exports/
+masks/
+*.json
+
+# App settings
+*.ini
+*.conf
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
