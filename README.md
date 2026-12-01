@@ -34,6 +34,11 @@ A desktop application for tracking any object in video using **SAM 2 (Segment An
 
 ## Technical overview
 
+![Pipeline: box or text prompt, GroundingDINO, SAM 2 segmentation, mask propagation, refinement and export](docs/images/sam2_tracker_pipeline.png)
+
+*Prompt once (box or text), SAM 2 propagates the masks through the whole video.*
+
+
 ### How it works
 
 ```mermaid
