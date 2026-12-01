@@ -7,6 +7,26 @@ A desktop application for tracking any object in video using **SAM 2 (Segment An
 
 ---
 
+## How it works
+
+```mermaid
+flowchart LR
+    V[Video] --> F[Any frame]
+    U1[Draw a box] --> SAM
+    U2["Type classes<br/>'helmet, vest, person'"] --> GD[GroundingDINO<br/>open-vocabulary boxes]
+    GD --> SAM[SAM 2<br/>promptable segmentation]
+    F --> SAM
+    SAM --> P[Propagate masks<br/>through the whole video]
+    P --> R[Refine on any frame<br/>+/- points]
+    R --> P
+    P --> E[Export: annotated MP4, mask video,<br/>PNG masks, COCO JSON, CSV boxes]
+```
+
+<p align="center">
+  <img src="docs/ui_screenshot.jpg" width="850" alt="SAM2 tracker desktop UI"/>
+  <br/><i>Desktop UI: video canvas with mask/box/label toggles and timeline (left), box and text prompt panel and tracked-object list (right)</i>
+</p>
+
 ## Features
 
 - Box-prompt and text-prompt tracking on video
